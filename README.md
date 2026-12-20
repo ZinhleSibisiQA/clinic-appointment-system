@@ -115,3 +115,53 @@ Developed as a portfolio project to demonstrate Python programming, web applicat
 
 **Note:** This project will use fictional patient information and will not store real medical records.
 
+
+clinic-appointment-system
+│
+├── clinic_system/
+│   ├── settings.py
+│   ├── urls.py
+│   ├── asgi.py
+│   └── wsgi.py
+│
+├── patients/
+│   ├── models.py
+│   ├── views.py
+│   ├── urls.py
+│   ├── forms.py
+│   └── tests/
+│
+├── appointments/
+│   ├── models.py
+│   ├── views.py
+│   ├── urls.py
+│   └── tests/
+│
+├── queues/
+│   ├── models.py
+│   ├── views.py
+│   ├── urls.py
+│   └── tests/
+│
+├── templates/
+├── static/
+│   ├── css/
+│   └── js/
+│
+├── api_tests/
+├── ui_tests/
+├── docs/
+│   ├── requirements.md
+│   ├── test-plan.md
+│   ├── test-cases.md
+│   └── bug-reports.md
+│
+├── .github/
+│   └── workflows/
+│       └── python.yml
+│
+├── manage.py
+├── requirements.txt
+├── pytest.ini
+├── .gitignore
+└── README.md
